@@ -1,0 +1,8 @@
+REQUIRED LIBRARIES:
+pandas
+numpy
+matplotlib
+seaborn
+scipy
+scikit-learn
+streamli
